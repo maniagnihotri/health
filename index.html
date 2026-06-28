@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Knee Recovery Tracker</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">KR</span>
+    <div>
+      <h1>Knee Recovery Tracker</h1>
+      <p id="weekBadge">Loading week...</p>
+    </div>
+  </div>
+  <nav class="tabs">
+    <button data-tab="today" class="tab active">Today</button>
+    <button data-tab="exercises" class="tab">Exercises</button>
+    <button data-tab="diet" class="tab">Diet</button>
+    <button data-tab="weight" class="tab">Weight</button>
+    <button data-tab="progress" class="tab">Progress</button>
+    <button data-tab="guide" class="tab">Guide</button>
+  </nav>
+</header>
+
+<main>
+  <section id="today" class="view active"></section>
+  <section id="exercises" class="view"></section>
+  <section id="diet" class="view"></section>
+  <section id="weight" class="view"></section>
+  <section id="progress" class="view"></section>
+  <section id="guide" class="view"></section>
+</main>
+
+<footer>
+  <small>Local-only • Data saved in your browser • Not medical advice — confirm progressions with your physio.</small>
+  <button id="resetBtn" class="ghost">Reset all data</button>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
